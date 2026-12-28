@@ -1,7 +1,7 @@
 # **Pivot**
 ## Built for Hackclub Survive 2026-2027
 
-A phone stand that can be positioned to your liking while being able to charge your phone and look at the screen.
+A phone stand that can be positioned to the camper's comfort while being able to charge your phone and look at the screen.
 ## Overview
 - **What it does:** Allows you to watch your phone hands free, while charging, in whatever position you want.
 - **Key features:**
